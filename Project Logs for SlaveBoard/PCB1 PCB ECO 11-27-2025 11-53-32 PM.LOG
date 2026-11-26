@@ -1,0 +1,15 @@
+Added Component: Designator=CN3(KF6-3.81)
+Add component (AddParameter): Name = "Manufacture PN"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=USB_VBUS Pin=CN1-
+Added Pin To Net: NetName=USB_VBUS Pin=CN1-
+Added Pin To Net: NetName=USB_VBUS Pin=CN1-
+Added Pin To Net: NetName=USB_VBUS Pin=CN1-
+Added Pin To Net: NetName=PhaseU Pin=CN3-1
+Added Pin To Net: NetName=GND Pin=CN3-2
+Added Pin To Net: NetName=PhaseV Pin=CN3-3
+Added Pin To Net: NetName=GND Pin=CN3-4
+Added Pin To Net: NetName=PhaseW Pin=CN3-5
+Added Pin To Net: NetName=GND Pin=CN3-6
+Added Member To Class: ClassName=Sheet2 Member=Component CN3 Terminal 6
+Added Room: Name=Sheet1

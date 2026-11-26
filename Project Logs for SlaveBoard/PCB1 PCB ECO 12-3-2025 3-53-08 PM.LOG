@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=CN4 Old Footprint=KF3-3.81 New Footprint=KF3-7.62-SCREW
+Added Pin To Net: NetName=GND Pin=CN1-
+Added Pin To Net: NetName=GND Pin=CN1-
+Added Pin To Net: NetName=GND Pin=CN1-
+Added Pin To Net: NetName=GND Pin=CN1-

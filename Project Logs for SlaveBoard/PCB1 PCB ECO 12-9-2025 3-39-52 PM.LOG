@@ -1,0 +1,9 @@
+Removed Member From Class: ClassName=Sheet2 Member=CN?
+Change Component Designator: OldDesignator=C26 NewDesignator=C27
+Change Component Designator: OldDesignator=C27 NewDesignator=C26
+Change Component Designator: OldDesignator=CN2 NewDesignator=CN3
+Change Component Designator: OldDesignator=CN3 NewDesignator=CN4
+Change Component Designator: OldDesignator=CN4 NewDesignator=CN5
+Change Component Designator: OldDesignator=CN5 NewDesignator=CN6
+Change Component Designator: OldDesignator=CN? NewDesignator=CN2
+Added Member To Class: ClassName=Sheet2 Member=Component CN3 210111003

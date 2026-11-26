@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=L1C Pin=CN4-3
+Removed Member From Class: ClassName=Sheet1 Member=CN6
+Removed Member From Class: ClassName=Sheet2 Member=CN6
+Change Component Footprint: Designator=CN4 Old Footprint=KF3-3.81 - VERTICAL New Footprint=KF2-3.81
+Change Component Comment : Designator=CN4 Old Comment=Terminal 3 New Comment=Terminal 2
+Added Pin To Net: NetName=L1C Pin=CN4-2
+Added Member To Class: ClassName=Sheet3 Member=Component C27 100nF/0603/50V
+Added Member To Class: ClassName=Sheet2 Member=Component CN2 JP2
+Added Member To Class: ClassName=Sheet1 Member=Component CN4 Terminal 2
+Added Member To Class: ClassName=Sheet3 Member=Component CN5 Terminal 6

@@ -1,0 +1,9 @@
+Change Component DesignItemId : Designator=L1 Old DesignItemId=L-DIP-1 New DesignItemId=Inductor
+Change Component Footprint: Designator=C17 Old Footprint=CA-ALU-6.3 New Footprint=CA-ALU-5L
+Change Component Footprint: Designator=C18 Old Footprint=CA-ALU-6.3 New Footprint=CA-ALU-5L
+Change Component Footprint: Designator=L1 Old Footprint=L-DIP-M-5.3 New Footprint=INDP8080X40N
+Change Component Comment : Designator=L1 Old Comment=L-DIP-1 New Comment=Inductor
+Change Component Library : Designator=L1 Old Library=HocARM.Net - Altium Library.IntLib New Library=GeneralComponents.SchLib
+Change component parameters: Designator = "L1" ("L1"); Footprint = "L-DIP-M-5.3"; UniqueID = "\NUQYLDLH" ("\NUQYLDLH")
+Change component parameters (AddParameter): Name = "Manufacture PN"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"

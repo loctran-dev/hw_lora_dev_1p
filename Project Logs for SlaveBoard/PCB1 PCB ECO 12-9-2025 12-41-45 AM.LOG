@@ -1,0 +1,45 @@
+Removed Member From Class: ClassName=Sheet1 Member=C24
+Removed Member From Class: ClassName=Sheet1 Member=CN2
+Added Component: Designator=U9(SOIC127P600X175-16N)
+Added Pin To Net: NetName=NetR46_2 Pin=U9-1
+Added Pin To Net: NetName=NetR47_2 Pin=U9-2
+Added Pin To Net: NetName=NetR48_2 Pin=U9-3
+Added Pin To Net: NetName=NetR49_2 Pin=U9-4
+Added Pin To Net: NetName=EXT_GND Pin=U9-8
+Added Pin To Net: NetName=EXT_24V Pin=U9-9
+Added Pin To Net: NetName=OUT1 Pin=U9-13
+Added Pin To Net: NetName=OUT2 Pin=U9-14
+Added Pin To Net: NetName=OUT3 Pin=U9-15
+Added Pin To Net: NetName=OUT4 Pin=U9-16
+Added Member To Class: ClassName=Sheet1 Member=Component C17 100uF/25V
+Added Member To Class: ClassName=Sheet1 Member=Component C18 100uF/25V
+Added Member To Class: ClassName=Sheet1 Member=Component C19 100nF/0603/50V
+Added Member To Class: ClassName=Sheet1 Member=Component C20 10uF/0805/50V
+Added Member To Class: ClassName=Sheet3 Member=Component C23 100nF/0603/50V
+Added Member To Class: ClassName=Sheet3 Member=Component C25 100nF/0603/50V
+Added Member To Class: ClassName=Sheet1 Member=Component CN3 Terminal 3
+Added Member To Class: ClassName=Sheet2 Member=Component R5 22R/0603/1%
+Added Member To Class: ClassName=Sheet2 Member=Component R7 680R/0603/1%
+Added Member To Class: ClassName=Sheet2 Member=Component R10 22R/0603/1%
+Added Member To Class: ClassName=Sheet2 Member=Component R12 4.7K/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R17 1K/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R18 4.7K/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R20 680R/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R21 4k7/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R23 680R/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R26 680R/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R29 4k7/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R31 680R/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R34 100R/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R36 4.7K/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R38 15k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R39 1k/0603/5%
+Added Member To Class: ClassName=Sheet3 Member=Component R40 15k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R41 1k/0603/5%
+Added Member To Class: ClassName=Sheet3 Member=Component R42 15k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R43 1k/0603/5%
+Added Member To Class: ClassName=Sheet3 Member=Component R44 15k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R45 10K/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R46 3.3k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component R47 3.3k/0603/1%
+Added Member To Class: ClassName=Sheet3 Member=Component U9 TPL7407L
