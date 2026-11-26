@@ -1,6 +1,0 @@
-Added Component: Designator=CN?(CN2-TH-1.25)
-Add component (AddParameter): Name = "Manufacture PN"; Value = ""; VariantName = "[No Variations]"
-Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
-Added Pin To Net: NetName=GND Pin=CN?-1
-Added Pin To Net: NetName=NetC8_2 Pin=CN?-2
-Added Member To Class: ClassName=Sheet2 Member=Component CN? JP2
